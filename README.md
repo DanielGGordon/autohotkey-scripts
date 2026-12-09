@@ -1,12 +1,11 @@
 # AutoHotkey scripts
 
-Small, free [AutoHotkey v2](https://www.autohotkey.com/) scripts for Windows. Each one is a
-single `.ahk` file with no other dependencies: install AutoHotkey v2, download the script and
-double-click it.
+My AutoHotkey scripts now live in **[ahk-gordon](https://github.com/DanielGGordon/ahk-gordon)**. This
+repository is kept only so old links keep working.
 
-| Script | What it does |
+| Script | Where it went |
 | --- | --- |
-| [Unzip Latest Download](unzip-latest-download/) | Press Ctrl+Shift+U in File Explorer to unzip your newest download into the folder you're in. |
+| Unzip Latest Download | [ahk-gordon `scripts/UnzipLatestDownload.ahk`](https://github.com/DanielGGordon/ahk-gordon/blob/main/scripts/UnzipLatestDownload.ahk) |
 
 ## License
 
